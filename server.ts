@@ -119,6 +119,11 @@ import { updateProductReviews } from './routes/updateProductReviews'
 import { servePrivacyPolicyProof } from './routes/privacyPolicyProof'
 import { profileImageUrlUpload } from './routes/profileImageUrlUpload'
 import { profileImageFileUpload } from './routes/profileImageFileUpload'
+import { exportBatchReport1, exportBatchReport2, exportBatchReport3, exportBatchReport4, exportBatchReport5, exportBatchReport6, exportBatchReport7, exportBatchReport8, exportBatchReport9, exportBatchReport10 } from './routes/batch50ExportGroup1'
+import { exportBatchReport11, exportBatchReport12, exportBatchReport13, exportBatchReport14, exportBatchReport15, exportBatchReport16, exportBatchReport17, exportBatchReport18, exportBatchReport19, exportBatchReport20 } from './routes/batch50ExportGroup2'
+import { exportBatchReport21, exportBatchReport22, exportBatchReport23, exportBatchReport24, exportBatchReport25, exportBatchReport26, exportBatchReport27, exportBatchReport28, exportBatchReport29, exportBatchReport30 } from './routes/batch50ExportGroup3'
+import { exportBatchReport31, exportBatchReport32, exportBatchReport33, exportBatchReport34, exportBatchReport35, exportBatchReport36, exportBatchReport37, exportBatchReport38, exportBatchReport39, exportBatchReport40 } from './routes/batch50ExportGroup4'
+import { exportBatchReport41, exportBatchReport42, exportBatchReport43, exportBatchReport44, exportBatchReport45, exportBatchReport46, exportBatchReport47, exportBatchReport48, exportBatchReport49, exportBatchReport50 } from './routes/batch50ExportGroup5'
 import { serveCodeFixes, checkCorrectFix } from './routes/vulnCodeFixes'
 import { imageCaptchas, verifyImageCaptcha } from './routes/imageCaptcha'
 import { upgradeToDeluxe, deluxeMembershipStatus } from './routes/deluxe'
@@ -605,6 +610,56 @@ function configureApp (app: ReturnType<typeof express>, seq: typeof sequelize) {
   app.put('/rest/basket/:id/coupon/:coupon', utils.asyncHandler(applyCoupon()))
   app.get('/rest/admin/application-version', utils.asyncHandler(retrieveAppVersion()))
   app.get('/rest/admin/application-configuration', utils.asyncHandler(retrieveAppConfiguration()))
+  app.get('/rest/admin/exportBatchReport1', utils.asyncHandler(exportBatchReport1()))
+  app.get('/rest/admin/exportBatchReport2', utils.asyncHandler(exportBatchReport2()))
+  app.get('/rest/admin/exportBatchReport3', utils.asyncHandler(exportBatchReport3()))
+  app.get('/rest/admin/exportBatchReport4', utils.asyncHandler(exportBatchReport4()))
+  app.get('/rest/admin/exportBatchReport5', utils.asyncHandler(exportBatchReport5()))
+  app.get('/rest/admin/exportBatchReport6', utils.asyncHandler(exportBatchReport6()))
+  app.get('/rest/admin/exportBatchReport7', utils.asyncHandler(exportBatchReport7()))
+  app.get('/rest/admin/exportBatchReport8', utils.asyncHandler(exportBatchReport8()))
+  app.get('/rest/admin/exportBatchReport9', utils.asyncHandler(exportBatchReport9()))
+  app.get('/rest/admin/exportBatchReport10', utils.asyncHandler(exportBatchReport10()))
+  app.get('/rest/admin/exportBatchReport11', utils.asyncHandler(exportBatchReport11()))
+  app.get('/rest/admin/exportBatchReport12', utils.asyncHandler(exportBatchReport12()))
+  app.get('/rest/admin/exportBatchReport13', utils.asyncHandler(exportBatchReport13()))
+  app.get('/rest/admin/exportBatchReport14', utils.asyncHandler(exportBatchReport14()))
+  app.get('/rest/admin/exportBatchReport15', utils.asyncHandler(exportBatchReport15()))
+  app.get('/rest/admin/exportBatchReport16', utils.asyncHandler(exportBatchReport16()))
+  app.get('/rest/admin/exportBatchReport17', utils.asyncHandler(exportBatchReport17()))
+  app.get('/rest/admin/exportBatchReport18', utils.asyncHandler(exportBatchReport18()))
+  app.get('/rest/admin/exportBatchReport19', utils.asyncHandler(exportBatchReport19()))
+  app.get('/rest/admin/exportBatchReport20', utils.asyncHandler(exportBatchReport20()))
+  app.get('/rest/admin/exportBatchReport21', utils.asyncHandler(exportBatchReport21()))
+  app.get('/rest/admin/exportBatchReport22', utils.asyncHandler(exportBatchReport22()))
+  app.get('/rest/admin/exportBatchReport23', utils.asyncHandler(exportBatchReport23()))
+  app.get('/rest/admin/exportBatchReport24', utils.asyncHandler(exportBatchReport24()))
+  app.get('/rest/admin/exportBatchReport25', utils.asyncHandler(exportBatchReport25()))
+  app.get('/rest/admin/exportBatchReport26', utils.asyncHandler(exportBatchReport26()))
+  app.get('/rest/admin/exportBatchReport27', utils.asyncHandler(exportBatchReport27()))
+  app.get('/rest/admin/exportBatchReport28', utils.asyncHandler(exportBatchReport28()))
+  app.get('/rest/admin/exportBatchReport29', utils.asyncHandler(exportBatchReport29()))
+  app.get('/rest/admin/exportBatchReport30', utils.asyncHandler(exportBatchReport30()))
+  app.get('/rest/admin/exportBatchReport31', utils.asyncHandler(exportBatchReport31()))
+  app.get('/rest/admin/exportBatchReport32', utils.asyncHandler(exportBatchReport32()))
+  app.get('/rest/admin/exportBatchReport33', utils.asyncHandler(exportBatchReport33()))
+  app.get('/rest/admin/exportBatchReport34', utils.asyncHandler(exportBatchReport34()))
+  app.get('/rest/admin/exportBatchReport35', utils.asyncHandler(exportBatchReport35()))
+  app.get('/rest/admin/exportBatchReport36', utils.asyncHandler(exportBatchReport36()))
+  app.get('/rest/admin/exportBatchReport37', utils.asyncHandler(exportBatchReport37()))
+  app.get('/rest/admin/exportBatchReport38', utils.asyncHandler(exportBatchReport38()))
+  app.get('/rest/admin/exportBatchReport39', utils.asyncHandler(exportBatchReport39()))
+  app.get('/rest/admin/exportBatchReport40', utils.asyncHandler(exportBatchReport40()))
+  app.get('/rest/admin/exportBatchReport41', utils.asyncHandler(exportBatchReport41()))
+  app.get('/rest/admin/exportBatchReport42', utils.asyncHandler(exportBatchReport42()))
+  app.get('/rest/admin/exportBatchReport43', utils.asyncHandler(exportBatchReport43()))
+  app.get('/rest/admin/exportBatchReport44', utils.asyncHandler(exportBatchReport44()))
+  app.get('/rest/admin/exportBatchReport45', utils.asyncHandler(exportBatchReport45()))
+  app.get('/rest/admin/exportBatchReport46', utils.asyncHandler(exportBatchReport46()))
+  app.get('/rest/admin/exportBatchReport47', utils.asyncHandler(exportBatchReport47()))
+  app.get('/rest/admin/exportBatchReport48', utils.asyncHandler(exportBatchReport48()))
+  app.get('/rest/admin/exportBatchReport49', utils.asyncHandler(exportBatchReport49()))
+  app.get('/rest/admin/exportBatchReport50', utils.asyncHandler(exportBatchReport50()))
   app.get('/rest/repeat-notification', utils.asyncHandler(repeatNotification()))
   app.get('/rest/continue-code', utils.asyncHandler(continueCode()))
   app.get('/rest/continue-code-findIt', utils.asyncHandler(continueCodeFindIt()))
